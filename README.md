@@ -64,22 +64,19 @@ Include screenshots such as:
 • Login and Register Screens
 
 <p align="center">
-  <img src="https://github.com/Psyche-pixel-ui/Academic_Progress_Dashboard/assets/LOGIN.png" width="400" alt="Login Screen">
-  <img src="https://github.com/Psyche-pixel-ui/Academic_Progress_Dashboard/assets/REGISTER.png" width="400" alt="Register Screen">
-</p>
+<img width="652" height="843" alt="Image" src="https://github.com/user-attachments/assets/cd7e1526-ced5-49a9-9441-0509a6e228c3" />
+
+<img width="651" height="913" alt="Image" src="https://github.com/user-attachments/assets/7e7bfd2e-8335-4735-9fee-5f2169a47c66" />
 
 • Dashboard View (Progress Overview)
 
 <p align="center">
-  <img src="https://github.com/Psyche-pixel-ui/Academic_Progress_Dashboard/assets/DASHBOARD.png" width="700" alt="Dashboard Overview">
-</p>
-
+<img width="1501" height="897" alt="Image" src="https://github.com/user-attachments/assets/4eed74f8-56cb-4516-b831-6ff3e4319cd5" />
 
 • Student Data Table
 
 <p align="center">
-  <img src="https://github.com/Psyche-pixel-ui/Academic_Progress_Dashboard/assets/STUDENT.png" width="700" alt="Student View">
-</p>
+<img width="1498" height="885" alt="Image" src="https://github.com/user-attachments/assets/702fac8c-7162-4301-ba35-33f7e5f1d25d" />
 
 **How to Run the Program**
 1. Make sure Python 3.x is installed.
